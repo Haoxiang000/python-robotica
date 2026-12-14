@@ -2,7 +2,10 @@ distancia_corta = 5
 distancia_larga = 40
 
 print("distancia_corta:", distancia_corta)
-if(distancia_corta < 10): print("atrás")
+
+if(distancia_corta < 10): 
+    print("atrás")
 
 print("distancia_larga:", distancia_larga)
-if(distancia_larga < 10): print("atrás")
+if(distancia_larga < 10): 
+    print("atrás")
