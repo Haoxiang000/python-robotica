@@ -1,0 +1,3 @@
+distancia_corta: 5
+atrás
+distancia_larga: 40
