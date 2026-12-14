@@ -1,0 +1,2 @@
+bateria_baja: parar
+bateria_alta: seguir
